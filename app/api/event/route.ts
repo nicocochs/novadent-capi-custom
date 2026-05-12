@@ -63,7 +63,7 @@ export async function POST(req: Request) {
           event_name: eventName || 'consulta_solicitada',
           event_time: Math.floor(Date.now() / 1000),
           action_source: 'website',
-          event_source_url: 'https://novadent.cl',
+          event_source_url: 'https://renacanovagenda.com',
           user_data: userData,
           ...(value && currency ? { value: parseFloat(value), currency } : {}),
         },
